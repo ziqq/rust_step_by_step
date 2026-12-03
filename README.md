@@ -1,6 +1,6 @@
 # Rust Step by Step
 
-Learn Rust from your first Cargo project to building and operating a backend service with HTTP and PostgreSQL. Each lesson pairs a runnable example with one practice exercise and tests that check your implementation.
+Learn Rust from basic types and variables to building and operating a backend service with HTTP and PostgreSQL. Each lesson pairs a runnable example with one practice exercise and tests that check your implementation.
 
 [English course map](docs/COURSE.md) · [Карта курса на русском](docs/ru/COURSE.md)
 
@@ -12,24 +12,27 @@ Use Rust 1.85 or newer with Cargo. The project uses Rust 2024.
 git clone https://github.com/ziqq/rust_step_by_step.git
 cd rust_step_by_step
 cargo test --workspace
-cargo run --quiet -p lesson-01
+cargo run --quiet -p lesson-01 --bin lesson-01
 ```
 
-The example prints one line.
+The example prints four values.
 
 ```text
-Configured port: 8080
+Temperature: -3
+Distance: 2.5
+Raining: true
+Grade: A
 ```
 
 ## Lessons
 
-1. **Your first Cargo project** · [English](docs/lessons/01-first-cargo-project.md) · [Русский](docs/ru/lessons/01-first-cargo-project.md) · [Example and exercise files](lessons/01-first-cargo-project)
+1. **Basic types and variables** · [English](docs/lessons/01-data-types.md) · [Русский](docs/ru/lessons/01-data-types.md) · [Example and exercise files](lessons/01-data-types)
 
-Start with Cargo, variables, branches, and functions. The course then moves through ownership and borrowing, structs and enums, error handling, modules, and testing. Later topics cover concurrency and async Rust, HTTP, PostgreSQL, configuration, observability, and deployment. The course maps track the sequence as lessons are added.
+Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 
 ## Practice
 
-Read the lesson, run its example, and implement the exercise in the lesson package. Run its practice tests when the exercise is ready. For lesson 01, the workspace test run checks the example and skips the four learner tests. Run those four tests explicitly from the repository root.
+Read the lesson, run its example, and implement the exercise in the lesson package. For lesson 01, the workspace test run checks the example. Run the learner test explicitly when you are ready.
 
 ```sh
 cargo test -p lesson-01 --test practice -- --ignored
