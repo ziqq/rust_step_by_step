@@ -1,0 +1,3 @@
+[workspace]
+members = ["lessons/01-first-cargo-project"]
+resolver = "3"
