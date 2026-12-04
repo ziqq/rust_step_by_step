@@ -27,6 +27,7 @@ Grade: A
 ## Lessons
 
 1. **Basic types and variables** · [English](docs/lessons/01-data-types.md) · [Русский](docs/ru/lessons/01-data-types.md) · [Example and exercise files](lessons/01-data-types)
+2. **Arithmetic, comparisons, and numeric conversions** · [English](docs/lessons/02-numeric-operations.md) · [Русский](docs/ru/lessons/02-numeric-operations.md) · [Example and exercise files](lessons/02-numeric-operations)
 
 Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 
