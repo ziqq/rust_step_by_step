@@ -1,3 +1,7 @@
 [workspace]
-members = ["lessons/01-data-types", "lessons/02-numeric-operations"]
+members = [
+    "lessons/01-data-types",
+    "lessons/02-numeric-operations",
+    "lessons/03-boolean-if",
+]
 resolver = "3"
