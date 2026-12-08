@@ -9,7 +9,7 @@ Start with basic types and work toward building a Rust backend independently. Ea
 1. [Basic types and variables](lessons/01-data-types.md)
 2. [Arithmetic, comparisons, and numeric conversions](lessons/02-numeric-operations.md)
 3. [Boolean expressions and if](lessons/03-boolean-if.md)
-4. Loops and ranges
+4. [Loops and ranges](lessons/04-loops-ranges.md)
 5. Functions, parameters, and return values
 6. Tuples, arrays, and indexing
 

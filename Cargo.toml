@@ -3,5 +3,6 @@ members = [
     "lessons/01-data-types",
     "lessons/02-numeric-operations",
     "lessons/03-boolean-if",
+    "lessons/04-loops-ranges",
 ]
 resolver = "3"
