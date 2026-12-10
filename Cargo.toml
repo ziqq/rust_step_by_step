@@ -4,5 +4,6 @@ members = [
     "lessons/02-numeric-operations",
     "lessons/03-boolean-if",
     "lessons/04-loops-ranges",
+    "lessons/05-functions",
 ]
 resolver = "3"

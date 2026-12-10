@@ -30,6 +30,7 @@ Grade: A
 2. **Arithmetic, comparisons, and numeric conversions** · [English](docs/lessons/02-numeric-operations.md) · [Русский](docs/ru/lessons/02-numeric-operations.md) · [Example and exercise files](lessons/02-numeric-operations)
 3. **Boolean expressions and if** · [English](docs/lessons/03-boolean-if.md) · [Русский](docs/ru/lessons/03-boolean-if.md) · [Example and exercise files](lessons/03-boolean-if)
 4. **Loops and ranges** · [English](docs/lessons/04-loops-ranges.md) · [Русский](docs/ru/lessons/04-loops-ranges.md) · [Example and exercise files](lessons/04-loops-ranges)
+5. **Functions, parameters, and return values** · [English](docs/lessons/05-functions.md) · [Русский](docs/ru/lessons/05-functions.md) · [Example and exercise files](lessons/05-functions)
 
 Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 
