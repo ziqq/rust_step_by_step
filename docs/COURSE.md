@@ -11,7 +11,7 @@ Start with basic types and work toward building a Rust backend independently. Ea
 3. [Boolean expressions and if](lessons/03-boolean-if.md)
 4. [Loops and ranges](lessons/04-loops-ranges.md)
 5. [Functions, parameters, and return values](lessons/05-functions.md)
-6. Tuples, arrays, and indexing
+6. [Tuples, arrays, and indexing](lessons/06-tuples-arrays.md)
 
 Read a small program, choose types for its values, and explain its output before running it.
 

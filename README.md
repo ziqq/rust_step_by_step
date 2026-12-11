@@ -31,6 +31,7 @@ Grade: A
 3. **Boolean expressions and if** · [English](docs/lessons/03-boolean-if.md) · [Русский](docs/ru/lessons/03-boolean-if.md) · [Example and exercise files](lessons/03-boolean-if)
 4. **Loops and ranges** · [English](docs/lessons/04-loops-ranges.md) · [Русский](docs/ru/lessons/04-loops-ranges.md) · [Example and exercise files](lessons/04-loops-ranges)
 5. **Functions, parameters, and return values** · [English](docs/lessons/05-functions.md) · [Русский](docs/ru/lessons/05-functions.md) · [Example and exercise files](lessons/05-functions)
+6. **Tuples, arrays, and indexing** · [English](docs/lessons/06-tuples-arrays.md) · [Русский](docs/ru/lessons/06-tuples-arrays.md) · [Example and exercise files](lessons/06-tuples-arrays)
 
 Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 
