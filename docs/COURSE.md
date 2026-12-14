@@ -17,7 +17,7 @@ Read a small program, choose types for its values, and explain its output before
 
 ## Ownership and collections
 
-7. Ownership, moves, and Copy
+7. [Ownership, moves, and Copy](lessons/07-ownership.md)
 8. Shared and mutable borrowing
 9. String, string slices, and UTF-8
 10. Vectors

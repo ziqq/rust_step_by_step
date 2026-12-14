@@ -32,6 +32,7 @@ Grade: A
 4. **Loops and ranges** · [English](docs/lessons/04-loops-ranges.md) · [Русский](docs/ru/lessons/04-loops-ranges.md) · [Example and exercise files](lessons/04-loops-ranges)
 5. **Functions, parameters, and return values** · [English](docs/lessons/05-functions.md) · [Русский](docs/ru/lessons/05-functions.md) · [Example and exercise files](lessons/05-functions)
 6. **Tuples, arrays, and indexing** · [English](docs/lessons/06-tuples-arrays.md) · [Русский](docs/ru/lessons/06-tuples-arrays.md) · [Example and exercise files](lessons/06-tuples-arrays)
+7. **Ownership, moves, and Copy** · [English](docs/lessons/07-ownership.md) · [Русский](docs/ru/lessons/07-ownership.md) · [Example and exercise files](lessons/07-ownership)
 
 Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 
