@@ -7,5 +7,6 @@ members = [
     "lessons/05-functions",
     "lessons/06-tuples-arrays",
     "lessons/07-ownership",
+    "lessons/08-borrowing",
 ]
 resolver = "3"
