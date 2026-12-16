@@ -19,7 +19,7 @@
 
 7. [Владение, перемещение и Copy](lessons/07-ownership.md)
 8. [Общие и изменяемые заимствования](lessons/08-borrowing.md)
-9. String, строковые срезы и UTF-8
+9. [String, строковые срезы и UTF-8](lessons/09-strings-utf8.md)
 10. Векторы
 11. Хеш-таблицы
 
