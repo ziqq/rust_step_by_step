@@ -35,6 +35,7 @@ Grade: A
 7. **Ownership, moves, and Copy** · [English](docs/lessons/07-ownership.md) · [Русский](docs/ru/lessons/07-ownership.md) · [Example and exercise files](lessons/07-ownership)
 8. **Shared and mutable borrowing** · [English](docs/lessons/08-borrowing.md) · [Русский](docs/ru/lessons/08-borrowing.md) · [Example and exercise files](lessons/08-borrowing)
 9. **String, string slices, and UTF-8** · [English](docs/lessons/09-strings-utf8.md) · [Русский](docs/ru/lessons/09-strings-utf8.md) · [Example and exercise files](lessons/09-strings-utf8)
+10. **Vectors** · [English](docs/lessons/10-vectors.md) · [Русский](docs/ru/lessons/10-vectors.md) · [Example and exercise files](lessons/10-vectors)
 
 Start with types and variables, then learn operators, conditions, loops, and functions. From there the course moves through ownership, collections, data modeling, errors, tests, and async Rust to a PostgreSQL-backed chat service you can deploy and diagnose.
 

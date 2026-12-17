@@ -20,7 +20,7 @@ Read a small program, choose types for its values, and explain its output before
 7. [Ownership, moves, and Copy](lessons/07-ownership.md)
 8. [Shared and mutable borrowing](lessons/08-borrowing.md)
 9. [String, string slices, and UTF-8](lessons/09-strings-utf8.md)
-10. Vectors
+10. [Vectors](lessons/10-vectors.md)
 11. Hash maps
 
 Explain when a value moves, borrow it when needed, and choose a collection for the task.
