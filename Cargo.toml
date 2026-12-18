@@ -10,5 +10,6 @@ members = [
     "lessons/08-borrowing",
     "lessons/09-strings-utf8",
     "lessons/10-vectors",
+    "lessons/11-hash-maps",
 ]
 resolver = "3"
